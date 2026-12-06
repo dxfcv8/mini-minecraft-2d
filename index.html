@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Мини-Майнкрафт 2D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Мини-Майнкрафт 2D</h1>
+  <p id="inv">Инвентарь пуст</p>
+  <button onclick="cave()">пещера</button>
+
+  <p id="craft">
+    <button onclick="craft('plank')">доски (1 бревно)</button>
+    <button onclick="craft('stick')">палка (2 доски)</button>
+    <button onclick="craft('hatch')">люк (1 доска)</button>
+    <button onclick="craftPickaxe()">кирка (3 доски, 2 палки)</button>
+    <button onclick="save()">сохранить полностью инвентарь</button>
+  </p>
+
+  <p id="hotbar"></p>   <!-- кнопки создаются из JS -->
+  <p id="msg"></p>
+
+  <div id="world"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    padding: 20px;
+    background: #87ceeb;   /* небо */
+    color: #222222;
+  }
+  #inv { font-size: 22px; font-weight: bold; }
+  #msg { font-size: 18px; min-height: 24px; }
+
+  /* Мир: 10 блоков в ряд */
+  #world {
+    display: grid;
+    grid-template-columns: repeat(10, 48px);
+    gap: 2px;
+    justify-content: center;
+  }
+  #world div {
+    width: 48px;
+    height: 48px;
+    box-sizing: border-box;
+    border: 2px solid rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+  }
+
+  #hotbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+#hotbar .hotbar-btn {
+  cursor: pointer;
+  padding: 4px 8px;
+}
+#hotbar .hotbar-btn.active {
+  outline: 3px solid #ff0;
+  font-weight: bold;
+}
+
+  /* ========== ВСЕ БЛОКИ ========== */
+  .grass      { background: linear-gradient(#5cb85c 30%, #8b5a2b 30%); }
+  .dirt       { background: #8b5a2b; }
+  .stone      { background: #8a8a8a; }
+  .air        { background: none; border-color: transparent; }
+  .coal       { background: #333333; }
+  .netherrack { background: #7a2a2a; }
+  .sand       { background: #e8d9a0; }
+  .wood       { background: #6b4423; }
+  .sandstone  { background: #d8c47a; }
+  .cactus     { background: #2e8b3e; }
+  .snow       { background: #f4f8ff; }
+  .ice        { background: #a8d8f0; }
+  .lava       { background: #ff6a00; }
+  .gold       { background: #ffd700; }
+  .leaves     { background: #2f7d32; }
+  .water      { background: #3a7bd5; }
+  .clay       { background: #a4a8b8; }
+  .iron       { background: #d8af93; }
+  .diamond    { background: #4ee6e6; }
